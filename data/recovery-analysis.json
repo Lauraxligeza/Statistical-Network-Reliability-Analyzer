@@ -1,0 +1,174 @@
+{
+  "configuration": {
+    "latency_threshold_ms": 50,
+    "change_window": 100,
+    "change_method": "statistical"
+  },
+  "integrity": [
+    {
+      "agent_id": "agent-01",
+      "session_id": "5b1cf053-0eb3-4926-b421-1d2d10ba6cc5",
+      "stream_id": "icmp-c1-10.100.0.26",
+      "stored_records": 60,
+      "unique_slots": 60,
+      "expected_slots": 60,
+      "duplicate_slots": 0,
+      "missing_slots": 0,
+      "duplicate_ids": 0,
+      "sequence_valid": true
+    }
+  ],
+  "reliability": [
+    {
+      "agent_id": "agent-01",
+      "session_id": "5b1cf053-0eb3-4926-b421-1d2d10ba6cc5",
+      "stream_id": "icmp-c1-10.100.0.26",
+      "protocol": "icmp",
+      "destination": "10.100.0.26",
+      "scheduled": 60,
+      "successful": 44,
+      "timeouts": 16,
+      "refused": 0,
+      "unreachable": 0,
+      "invalid_responses": 0,
+      "measurement_errors": 0,
+      "scheduler_missed": 0,
+      "executed": 60,
+      "valid_measurements": 60,
+      "observed_success_rate": 0.733333333333333,
+      "measurement_coverage": 1,
+      "success_lower_bound": 0.733333333333333,
+      "success_upper_bound": 0.733333333333333
+    }
+  ],
+  "latency": [
+    {
+      "agent_id": "agent-01",
+      "session_id": "5b1cf053-0eb3-4926-b421-1d2d10ba6cc5",
+      "stream_id": "icmp-c1-10.100.0.26",
+      "protocol": "icmp",
+      "destination": "10.100.0.26",
+      "samples": 44,
+      "minimum_ms": 21.9,
+      "maximum_ms": 30.5,
+      "mean_ms": 25.4295454545455,
+      "median_ms": 25.7,
+      "sd_ms": 2.0661816873953,
+      "mad_ms": 1.70499,
+      "iqr_ms": 3.275,
+      "p95_ms": 28.54,
+      "p99_ms": 29.769,
+      "p95_support": "limited",
+      "p99_support": "insufficient"
+    }
+  ],
+  "operational_states": [
+    {
+      "agent_id": "agent-01",
+      "session_id": "5b1cf053-0eb3-4926-b421-1d2d10ba6cc5",
+      "stream_id": "icmp-c1-10.100.0.26",
+      "total_slots": 60,
+      "healthy": 44,
+      "degraded": 0,
+      "failed": 16,
+      "unknown": 0,
+      "healthy_ratio": 0.733333333333333,
+      "degraded_ratio": 0,
+      "failed_ratio": 0.266666666666667,
+      "unknown_ratio": 0
+    }
+  ],
+  "state_runs": [
+    {
+      "agent_id": "agent-01",
+      "session_id": "5b1cf053-0eb3-4926-b421-1d2d10ba6cc5",
+      "stream_id": "icmp-c1-10.100.0.26",
+      "run_id": 1,
+      "state": "HEALTHY",
+      "start_seq": 0,
+      "end_seq": 24,
+      "slots": 25,
+      "scheduled_span_ms": 12000
+    },
+    {
+      "agent_id": "agent-01",
+      "session_id": "5b1cf053-0eb3-4926-b421-1d2d10ba6cc5",
+      "stream_id": "icmp-c1-10.100.0.26",
+      "run_id": 2,
+      "state": "FAILED",
+      "start_seq": 25,
+      "end_seq": 40,
+      "slots": 16,
+      "scheduled_span_ms": 7500
+    },
+    {
+      "agent_id": "agent-01",
+      "session_id": "5b1cf053-0eb3-4926-b421-1d2d10ba6cc5",
+      "stream_id": "icmp-c1-10.100.0.26",
+      "run_id": 3,
+      "state": "HEALTHY",
+      "start_seq": 41,
+      "end_seq": 59,
+      "slots": 19,
+      "scheduled_span_ms": 9000
+    }
+  ],
+  "failure_summary": [
+    {
+      "agent_id": "agent-01",
+      "session_id": "5b1cf053-0eb3-4926-b421-1d2d10ba6cc5",
+      "stream_id": "icmp-c1-10.100.0.26",
+      "total_runs": 3,
+      "failure_runs": 1,
+      "healthy_runs": 2,
+      "degraded_runs": 0,
+      "unknown_runs": 0,
+      "longest_failure_slots": 16,
+      "longest_failure_span_ms": 7500,
+      "mean_failure_slots": 16
+    }
+  ],
+  "recoveries": [
+    {
+      "agent_id": "agent-01",
+      "session_id": "5b1cf053-0eb3-4926-b421-1d2d10ba6cc5",
+      "stream_id": "icmp-c1-10.100.0.26",
+      "previous_seq": 40,
+      "seq_id": 41,
+      "previous_state": "FAILED",
+      "state": "HEALTHY",
+      "recovery_type": "full_recovery",
+      "scheduled_at_ns": "1797183398254384565",
+      "latency_ms": 22.5
+    }
+  ],
+  "dependence": [
+    {
+      "agent_id": "agent-01",
+      "session_id": "5b1cf053-0eb3-4926-b421-1d2d10ba6cc5",
+      "stream_id": "icmp-c1-10.100.0.26",
+      "segment_id": 1,
+      "start_seq": 0,
+      "end_seq": 24,
+      "samples": 25,
+      "lag1_autocorrelation": 0.328269301842629,
+      "effective_sample_size": 12.6429688848775,
+      "effective_sample_size_pct": 50.5718755395099,
+      "stationarity_verified": false
+    },
+    {
+      "agent_id": "agent-01",
+      "session_id": "5b1cf053-0eb3-4926-b421-1d2d10ba6cc5",
+      "stream_id": "icmp-c1-10.100.0.26",
+      "segment_id": 3,
+      "start_seq": 41,
+      "end_seq": 59,
+      "samples": 19,
+      "lag1_autocorrelation": -0.210422983889808,
+      "effective_sample_size": 29.1270341267087,
+      "effective_sample_size_pct": 153.300179614256,
+      "stationarity_verified": false
+    }
+  ],
+  "change_points": []
+}
